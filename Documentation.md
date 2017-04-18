@@ -165,3 +165,8 @@ It often occurs that Simulink's highlight colors (red/yellow or blue/cyan) are n
 
 #### Reset block colors
 This menu item resets all selected blocks to the default black/white colors.
+
+### Generation
+
+#### Generate MATLAB Function block
+Generates a template MATLAB Function block based on a selection of unconnected signals, with the appropriate number of input and output ports. If the selected signals are labeled, these names are inherited.
